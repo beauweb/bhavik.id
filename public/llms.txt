@@ -1,19 +1,63 @@
-# Bhavik Panchal (beaubhavik)
+# Bhavik Panchal (beaubhavik / Bhavik)
 
-- Role: Senior Software Engineer & WordPress Architect
+- Role: Senior Software Engineer | WordPress Architect | WordPress Core Contributor
 - Operational Base: Ahmedabad, Gujarat, India
 - Domain Endpoint: https://bhavik.id
-- Consolidated Profiles: Verified across LinkedIn, X/Twitter, GitHub, and WordPress.org Core.
-- Secure Channels: Email: hello@bhavik.id | WhatsApp/Call: +918000003814
+- Current Company: BOSC Tech Labs Private Limited (2025–present), Gandhinagar
+- Contact: hello@bhavik.id | +91 8000003814
 
-## Professional Framework Summary
+## Profiles
 
-Senior Full-Stack Software Engineer with 12+ years of production runtime experience engineering high-scale corporate WordPress ecosystems, AWS/Linux systems automation, data management pipelines, and strict Web Performance Optimization (Core Web Vitals).
+- LinkedIn: https://www.linkedin.com/in/bhavikpanchalofficial/
+- GitHub: https://github.com/beauweb
+- WordPress.org: https://profiles.wordpress.org/beaubhavik/
+- Medium: https://beaubhavik.medium.com
+- X / Twitter: https://x.com/bhavikdev
+- daily.dev: https://daily.dev/beaubhavik
+- Mastodon: https://mastodon.social/@beaubhavik
 
-## Explicit Technical Capabilities Matrix
+## Professional Summary
 
-- Core Infrastructure: AWS Ecosystem (EC2, S3, RDS, Lambda, Lightsail), Linux Server Security Operations, Shell Scripting Automation.
-- Custom Backend & CMS: PHP, WordPress Core Architecture, WordPress Plugin Author (Creator of Frozzer with WP-CLI tools), CodeIgniter, Drupal, Node.js, Enterprise REST APIs.
-- Interactive UX Layer: Next.js Single Page Applications, React.js Component trees, JavaScript/jQuery, Responsive Semantic Layout CSS/HTML.
-- Observation & Storage: MySQL Query Tuning, Database Architecture, Performance Engineering (PageSpeed Engine).
-- Automated Delivery: GitLab CI/CD, Git Distributed Collaboration Frameworks.
+Senior Software Engineer with 12+ years of production experience across enterprise WordPress architecture, AWS/Linux cloud infrastructure, and web performance engineering. WordPress Core Contributor and open-source plugin author, working at the intersection of WordPress engineering, cloud infrastructure, and Core Web Vitals performance — owning problems end to end, from architecture through deployment.
+
+## Technical Capabilities
+
+- Enterprise WordPress: custom plugin and theme engineering, dynamic ecommerce builds, CMS work across WordPress, Drupal, and CodeIgniter
+- Cloud & Server Infrastructure: AWS (EC2, S3, RDS, Lambda, LightSail), Linux administration, shell scripting, system security, network configuration
+- Performance Engineering: Google PageSpeed and Core Web Vitals optimization for production-scale sites
+- API Design & Integration: RESTful API development, CRUD services, JSON contracts, HTTP endpoints, AJAX-based third-party integration
+- CI/CD & Automation: GitLab CI/CD pipelines, automated build/deploy workflows, Git-based collaboration
+- Frontend: React.js, JavaScript/jQuery, HTML/CSS, Node.js
+
+## Open Source — Frozzer (WordPress.org)
+
+Frozzer – Update Control (v1.1.0, live on WordPress.org) is a free plugin that freezes WordPress core, plugin, and theme updates — globally or per individual item. Features: activity log, dashboard status widget, colour-coded admin-bar indicator, settings export/import, and WP-CLI support.
+
+- WordPress.org listing: https://wordpress.org/plugins/frozzer/
+- Author profile: https://profiles.wordpress.org/beaubhavik/
+
+## Open Source Timeline
+
+- 2014 — Began professional WordPress development
+- 2020 — Published Frozzer, first WordPress.org plugin; earned Plugin Developer badge
+- 2022 — Began contributing to WordPress Core
+- 2026 — Active WordPress Core Contributor and plugin maintainer
+
+## Career Timeline
+
+- 2025–present — BOSC Tech Labs Private Limited, Gandhinagar
+- 2024–2025 — Beardog Digital, LLC, Senior Software Engineer, Ahmedabad
+- 2022–2024 — DRC Systems India Limited, Senior Software Engineer, Gandhinagar
+- 2020–2022 — Webslaw India Pvt. Ltd, Senior Software Engineer, Ahmedabad
+- 2019–2020 — TOPS Infosolutions Pvt. Ltd, Software Engineer, Ahmedabad
+- 2018–2019 — Vyomdisk India Pvt. Ltd, WordPress Developer, Ahmedabad
+- 2014–2018 — Samcom Technobrains, WordPress Developer, Ahmedabad
+
+## Education
+
+- M.C.A — Gujarat Technological University (GTU), 2010–2013
+- B.C.A — Gujarat University (GU), 2007–2010
+
+## Languages
+
+English, Hindi, Gujarati — professional typing proficiency 60+ WPM at 95%+ accuracy.

@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { GraduationCap, MapPin, Languages, Radio, Terminal, Keyboard } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
@@ -27,6 +28,25 @@ const SPECIALTY_ICONS: Record<string, React.ReactNode> = {
  */
 export default function About() {
   const current = EXPERIENCE[0];
+  const scanRef = useRef<HTMLElement>(null);
+
+  /* Toggle scanline effect when portrait scrolls into / out of view */
+  useEffect(() => {
+    const el = scanRef.current;
+    if (!el) return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          el.classList.add("scanframe-active");
+        } else {
+          el.classList.remove("scanframe-active");
+        }
+      },
+      { threshold: 0.15 }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   return (
     <section id="profile" className="relative overflow-hidden py-20 md:py-28 lg:py-40">
@@ -48,10 +68,9 @@ export default function About() {
           {/* ---------------- portrait module ---------------- */}
           <Reveal>
             <TiltCard max={5} className="mx-auto w-full max-w-[440px] rounded-2xl">
-              <figure className="scanframe group relative overflow-hidden rounded-2xl border border-line bg-panel">
+              <figure ref={scanRef} className="scanframe group relative overflow-hidden rounded-2xl border border-line bg-panel">
                 <img
-                  src="/bhavik-portrait.jpg"
-                  srcSet="/bhavik-portrait.jpg 1x, /bhavik-portrait@2x.jpg 2x"
+                  src="/bhavik-software-engineer.png"
                   alt={`Portrait of ${PROFILE.name}`}
                   width={700}
                   height={700}

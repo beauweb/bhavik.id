@@ -86,7 +86,7 @@ const personJsonLd = {
   name: PROFILE.name,
   alternateName: SEO.alternateNames,
   url: "https://bhavik.id",
-  image: "https://bhavik.id/bhavik-portrait.jpg",
+  image: "https://bhavik.id/bhavik-software-engineer.png",
   jobTitle: "Senior Software Engineer & WordPress Architect",
   worksFor: {
     "@type": "Organization",

@@ -1,35 +1,40 @@
 /**
- * Search and entity language verified against the deployed bhavik.id content
- * on 2026-07-14, with supplied entity aliases kept in one source of truth.
+ * Search and entity language verified directly against the live bhavik.id
+ * deployment on 2026-07-14. Source of truth: https://bhavik.id
  */
 export const SEO = {
-  title: "Bhavik Panchal (Bhavik Lakhe) | Senior Software Engineer & WordPress Architect",
+  title: "Bhavik Panchal | Senior Software Engineer & WordPress Architect",
   description:
-    "Official terminal interface of Bhavik Panchal (Bhavik Lakhe). 12+ years deploying enterprise WordPress platforms, AWS/Linux cloud architecture, performance optimization, and custom plugins.",
+    "Official terminal interface of Bhavik Panchal. 12+ years deploying enterprise WordPress platforms, AWS/Linux cloud architecture, performance optimization, and custom plugins.",
   keywords: [
     "Bhavik Panchal",
-    "Bhavik Lakhe",
+    "Bhavik",
     "bhavik.id",
+    "beaubhavik",
     "WordPress Architect India",
     "WordPress Developer Ahmedabad",
     "Enterprise WordPress Platforms",
     "AWS Linux Systems Engineer",
     "Core Web Vitals Specialist",
+    "WordPress Core Contributor",
     "Frozzer Plugin WP-CLI",
   ],
-  alternateNames: ["Bhavik Lakhe", "Bhavik ID", "beaubhavik", "bhavikdev"],
+  alternateNames: ["Bhavik", "Bhavik ID", "beaubhavik", "bhavikdev"],
   contextualRoles: [
+    "Senior Software Engineer",
     "WordPress Architect India",
-    "Senior WordPress Engineer Ahmedabad",
-    "Enterprise WordPress Platform Architect",
-    "Linux Systems Infrastructure Engineer",
+    "WordPress Core Contributor",
+    "Performance & Core Web Vitals Engineer",
+    "AWS & Linux Infrastructure Engineer",
+    "CI/CD & Automation Engineer",
   ],
   technicalCapabilities: [
-    "Next.js Headless WordPress Setup",
-    "AWS Lambda EC2 RDS Architecture",
-    "Linux Server Hardening & Shell Scripting",
-    "Core Web Vitals Optimization Expert",
-    "WP-CLI Custom Integration",
-    "Frozzer WordPress Plugin Developer",
+    "Enterprise WordPress Plugin & Theme Engineering",
+    "AWS Cloud Infrastructure (EC2, S3, RDS, Lambda, LightSail)",
+    "Linux Server Administration & Shell Scripting",
+    "Core Web Vitals & Google PageSpeed Optimization",
+    "RESTful API Design & Third-Party Integration",
+    "GitLab CI/CD Pipeline Automation",
+    "Frozzer WordPress Plugin (Update Control, WP-CLI support) — Author",
   ],
 } as const;

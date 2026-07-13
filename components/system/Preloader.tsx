@@ -4,8 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { emit } from "@/lib/utils";
 import { OS_VERSION, yearsSince } from "@/lib/data/profile";
 
-const KEY = "bhavik-os-booted";
-
 const LINES = [
   `BHAVIK.OS ${OS_VERSION} — boot sequence`,
   "mounting /experience .......... ok",
@@ -16,9 +14,9 @@ const LINES = [
 ];
 
 /**
- * A ~1.4s terminal boot the first time you land, then never again
- * that session. Reduced-motion users and returning visitors skip
- * straight to content; the hero listens for `os:booted` either way.
+ * Terminal boot sequence — plays every hard refresh / navigation.
+ * Reduced-motion users skip straight to content.
+ * The hero listens for `os:booted` either way.
  */
 export default function Preloader() {
   const [visible, setVisible] = useState(false);
@@ -28,9 +26,8 @@ export default function Preloader() {
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const seen = sessionStorage.getItem(KEY) === "1";
 
-    if (reduced || seen) {
+    if (reduced) {
       emit("os:booted");
       return;
     }
@@ -51,7 +48,6 @@ export default function Preloader() {
       setTimeout(() => {
         if (done.current) return;
         done.current = true;
-        sessionStorage.setItem(KEY, "1");
         document.documentElement.classList.remove("no-scroll");
         emit("os:booted");
         setVisible(false);
