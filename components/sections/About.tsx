@@ -82,7 +82,7 @@ export default function About() {
                     <span className="h-1.5 w-1.5 rounded-full bg-neon motion-safe:animate-pulse-dot" />
                     online
                   </span>
-                  <span className="rounded-full border border-line bg-bg/70 px-2.5 py-1 text-mute backdrop-blur-sm">
+                  <span className="hidden rounded-full border border-line bg-bg/70 px-2.5 py-1 text-mute backdrop-blur-sm sm:inline">
                     23.03°N 72.58°E
                   </span>
                 </div>
@@ -103,9 +103,9 @@ export default function About() {
             </TiltCard>
 
             {/* current deployment badge */}
-            <div className="mx-auto mt-4 flex w-full max-w-[440px] items-center gap-3 rounded-xl border border-line bg-panel/60 px-4 py-3">
+            <div className="mx-auto mt-4 flex w-full max-w-[440px] items-start gap-3 rounded-xl border border-line bg-panel/60 px-4 py-3">
               <Radio size={14} className="shrink-0 text-neon" aria-hidden="true" />
-              <p className="min-w-0 truncate font-mono text-[11px] uppercase tracking-[0.14em] text-mute">
+              <p className="min-w-0 break-words font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-mute">
                 currently deployed @{" "}
                 <span className="text-ink">{current.company}</span>
               </p>

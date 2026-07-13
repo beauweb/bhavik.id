@@ -19,6 +19,24 @@ type Line = { type: "in" | "out" | "ok" | "err"; text: string };
 
 const PROMPT = "bhavik@bhavik.id:~$";
 
+const TERMINAL_FAQS = [
+  {
+    question: "Who is Bhavik Panchal?",
+    answer:
+      "Bhavik Panchal is a Senior Software Engineer and WordPress Architect in Ahmedabad with 12+ years of production experience across enterprise WordPress, AWS, Linux, and performance engineering.",
+  },
+  {
+    question: "What does Bhavik specialize in?",
+    answer:
+      "His work includes enterprise WordPress architecture, custom plugins, Next.js, AWS infrastructure, Linux server hardening, WP-CLI integrations, Core Web Vitals optimization, and CI/CD automation.",
+  },
+  {
+    question: "How can I contact Bhavik?",
+    answer:
+      "Use hello@bhavik.id, call +91 80000 03814, or run the WhatsApp command in the interactive terminal to start a direct chat.",
+  },
+] as const;
+
 const NEOFETCH = String.raw`
  ██████  ██   ██  █████  ██    ██ ██ ██   ██
  ██   ██ ██   ██ ██   ██ ██    ██ ██ ██  ██
@@ -34,7 +52,8 @@ function buildHelp(): string[] {
     "  typing        professional typing statistics",
     "  stack         installed packages",
     "  history       deployment history",
-    "  contact       how to reach the operator",
+    "  contact       contact details and WhatsApp chat",
+    "  whatsapp      start a secure WhatsApp chat",
     "  cv            download the CV (pdf)",
     "  frozzer       the WordPress.org plugin",
     "  neofetch      system information",
@@ -60,7 +79,7 @@ export default function Terminal() {
   const [history, setHistory] = useState<string[]>([]);
   const [histIdx, setHistIdx] = useState(-1);
   const inputRef = useRef<HTMLInputElement>(null);
-  const scrollRef = useRef<HTMLDivElement>(null);
+  const scrollRef = useRef<HTMLUListElement>(null);
 
   /* external focus requests (hero CTA, ⌘K) */
   useEffect(() => on("terminal:focus", () => inputRef.current?.focus()), []);
@@ -134,16 +153,23 @@ export default function Terminal() {
           break;
 
         case "contact":
-          out.push(
-            { type: "out", text: `  email     ${PROFILE.email}` },
-            { type: "out", text: `  phone     ${PROFILE.phone}` },
-            { type: "out", text: `  github    ${LINKS.github.url}` },
-            { type: "out", text: `  linkedin  ${LINKS.linkedin.url}` },
-            { type: "out", text: `  x         ${LINKS.x.url}` },
-            { type: "out", text: `  mastodon  ${LINKS.mastodon.url}` },
-            { type: "out", text: `  wp.org    ${LINKS.wordpress.url}` }
-          );
+        case "whatsapp":
+        case "chat": {
+          if (name === "contact") {
+            out.push(
+              { type: "out", text: `  email     ${PROFILE.email}` },
+              { type: "out", text: `  phone     ${PROFILE.phone}` },
+              { type: "out", text: `  github    ${LINKS.github.url}` },
+              { type: "out", text: `  linkedin  ${LINKS.linkedin.url}` },
+              { type: "out", text: `  wp.org    ${LINKS.wordpress.url}` }
+            );
+          }
+          out.push({ type: "ok", text: "Initializing secure WhatsApp handshake protocol..." });
+          window.setTimeout(() => {
+            window.open(PROFILE.whatsAppUrl, "_blank", "noopener,noreferrer");
+          }, 350);
           break;
+        }
 
         case "cv": {
           out.push({ type: "ok", text: "fetching Bhavik-Panchal-CV.pdf …" });
@@ -313,15 +339,15 @@ export default function Terminal() {
             </div>
 
             {/* output */}
-            <div
+            <ul
               ref={scrollRef}
               role="log"
               aria-live="polite"
               aria-label="Terminal output"
-              className="h-[320px] overflow-y-auto break-words px-4 py-4 font-mono text-[12.5px] leading-6 sm:h-[380px] sm:px-5 sm:text-[13px]"
+              className="m-0 h-[320px] list-none overflow-y-auto break-words px-4 py-4 font-mono text-[12.5px] leading-6 sm:h-[380px] sm:px-5 sm:text-[13px]"
             >
               {lines.map((line, i) => (
-                <p
+                <li
                   key={i}
                   className={
                     line.type === "in"
@@ -340,11 +366,11 @@ export default function Terminal() {
                   ) : (
                     <span className="whitespace-pre-wrap">{line.text || "\u00A0"}</span>
                   )}
-                </p>
+                </li>
               ))}
 
               {/* prompt */}
-              <div className="flex items-center gap-2">
+              <li className="flex items-center gap-2">
                 <span className="shrink-0 text-cyan">{PROMPT}</span>
                 <input
                   ref={inputRef}
@@ -358,8 +384,8 @@ export default function Terminal() {
                   autoCorrect="off"
                   spellCheck={false}
                 />
-              </div>
-            </div>
+              </li>
+            </ul>
 
             {/* hint bar */}
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-dim sm:px-5">
@@ -381,6 +407,18 @@ export default function Terminal() {
             </div>
           </div>
         </Reveal>
+
+        <aside className="sr-only" aria-label="Frequently asked questions about Bhavik Panchal">
+          <h3>Frequently asked questions</h3>
+          <ul>
+            {TERMINAL_FAQS.map((faq) => (
+              <li key={faq.question}>
+                <h4>{faq.question}</h4>
+                <p>{faq.answer}</p>
+              </li>
+            ))}
+          </ul>
+        </aside>
       </div>
     </section>
   );

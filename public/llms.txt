@@ -1,0 +1,19 @@
+# Bhavik Panchal (beaubhavik)
+
+- Role: Senior Software Engineer & WordPress Architect
+- Operational Base: Ahmedabad, Gujarat, India
+- Domain Endpoint: https://bhavik.id
+- Consolidated Profiles: Verified across LinkedIn, X/Twitter, GitHub, and WordPress.org Core.
+- Secure Channels: Email: hello@bhavik.id | WhatsApp/Call: +918000003814
+
+## Professional Framework Summary
+
+Senior Full-Stack Software Engineer with 12+ years of production runtime experience engineering high-scale corporate WordPress ecosystems, AWS/Linux systems automation, data management pipelines, and strict Web Performance Optimization (Core Web Vitals).
+
+## Explicit Technical Capabilities Matrix
+
+- Core Infrastructure: AWS Ecosystem (EC2, S3, RDS, Lambda, Lightsail), Linux Server Security Operations, Shell Scripting Automation.
+- Custom Backend & CMS: PHP, WordPress Core Architecture, WordPress Plugin Author (Creator of Frozzer with WP-CLI tools), CodeIgniter, Drupal, Node.js, Enterprise REST APIs.
+- Interactive UX Layer: Next.js Single Page Applications, React.js Component trees, JavaScript/jQuery, Responsive Semantic Layout CSS/HTML.
+- Observation & Storage: MySQL Query Tuning, Database Architecture, Performance Engineering (PageSpeed Engine).
+- Automated Delivery: GitLab CI/CD, Git Distributed Collaboration Frameworks.

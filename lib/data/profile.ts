@@ -22,6 +22,7 @@ export const PROFILE = {
   email: "hello@bhavik.id",
   phone: "+91 80000 03814",
   phoneRaw: "+918000003814",
+  whatsAppUrl: "https://wa.me/918000003814",
   domain: "bhavik.id",
   cvPath: "/Bhavik-Panchal-CV.pdf",
   // Summary shown in the About/Profile section
