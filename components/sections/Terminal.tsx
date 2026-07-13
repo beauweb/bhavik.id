@@ -287,7 +287,7 @@ export default function Terminal() {
   };
 
   return (
-    <section id="terminal" className="relative py-28 md:py-40">
+    <section id="terminal" className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
           num="07"
@@ -318,7 +318,7 @@ export default function Terminal() {
               role="log"
               aria-live="polite"
               aria-label="Terminal output"
-              className="h-[380px] overflow-y-auto px-4 py-4 font-mono text-[12.5px] leading-6 sm:px-5 sm:text-[13px]"
+              className="h-[320px] overflow-y-auto break-words px-4 py-4 font-mono text-[12.5px] leading-6 sm:h-[380px] sm:px-5 sm:text-[13px]"
             >
               {lines.map((line, i) => (
                 <p
@@ -373,7 +373,7 @@ export default function Terminal() {
                     inputRef.current?.focus();
                   }}
                   data-cursor="hover"
-                  className="text-mute transition-colors hover:text-cyan"
+                  className="min-h-9 px-1 text-mute transition-colors hover:text-cyan"
                 >
                   {c}
                 </button>

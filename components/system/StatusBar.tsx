@@ -49,7 +49,7 @@ export default function StatusBar() {
   }, []);
 
   return (
-    <header className="glass fixed inset-x-0 top-0 z-[80] h-11">
+    <header className="glass fixed inset-x-0 top-0 z-[80] h-12 sm:h-11">
       <div className="mx-auto flex h-full max-w-[1400px] items-center justify-between gap-3 px-4 font-mono text-[11px] tracking-[0.12em] text-mute sm:px-6">
         {/* left: identity */}
         <button
@@ -79,7 +79,7 @@ export default function StatusBar() {
           <button
             onClick={() => emit("palette:open")}
             data-cursor="hover"
-            className="rounded-md border border-line px-2 py-1 uppercase transition-colors hover:border-cyan/60 hover:text-cyan"
+            className="min-h-9 rounded-md border border-line px-2 py-1 uppercase transition-colors hover:border-cyan/60 hover:text-cyan"
             aria-label="Open command palette"
           >
             {isMac ? "⌘" : "Ctrl+"}K

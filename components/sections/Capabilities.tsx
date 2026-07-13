@@ -27,7 +27,7 @@ const ICONS: Record<string, React.ReactNode> = {
  */
 export default function Capabilities() {
   return (
-    <section id="capabilities" className="relative py-28 md:py-40">
+    <section id="capabilities" className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
           num="02"
@@ -36,7 +36,7 @@ export default function Capabilities() {
           desc="Six disciplines, each proven across multiple companies and years of production traffic."
         />
 
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3">
           {CAPABILITIES.map((cap, i) => (
             <Reveal as="li" key={cap.id} delay={(i % 3) * 0.08}>
               <Spot className="hud shine group h-full p-6 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-glow-cyan sm:p-7">

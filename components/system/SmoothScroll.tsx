@@ -16,12 +16,12 @@ export default function SmoothScroll({
 }) {
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced) return;
+    const coarse = window.matchMedia("(pointer: coarse)").matches;
+    if (reduced || coarse) return;
 
     const lenis = new Lenis({
       lerp: 0.11,
       wheelMultiplier: 1,
-      touchMultiplier: 1.4,
     });
     window.__lenis = lenis;
 

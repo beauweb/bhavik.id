@@ -13,11 +13,12 @@
 
 html {
   scroll-behavior: auto; /* Lenis owns scrolling; native smooth would fight it */
+  overflow-x: clip;
 }
 
 body {
   background-color: var(--c-bg);
-  overflow-x: hidden;
+  overflow-x: clip;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -90,7 +91,7 @@ body {
 @layer components {
   /* page gutter */
   .cx {
-    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-10;
+    @apply mx-auto w-full min-w-0 max-w-[1200px] px-5 sm:px-8 lg:px-10;
   }
 
   /* micro label — the system's typographic voice */
@@ -176,7 +177,7 @@ body {
 
 /* hero display sizing */
 .hero-title {
-  font-size: clamp(3.2rem, 12.5vw, 9.5rem);
+  font-size: clamp(3rem, 12.5vw, 9.5rem);
   line-height: 0.94;
   letter-spacing: -0.02em;
 }
@@ -351,4 +352,19 @@ body {
 }
 .glitch-hover:hover {
   animation: glitchshift 0.5s steps(2) 1;
+}
+
+/* Coarse pointers should retain the visual system without paying for
+   pointer-only effects during scroll and tap interactions. */
+@media (pointer: coarse) {
+  .spot::after,
+  .hud::before,
+  .hud::after {
+    display: none;
+  }
+
+  .scanframe::after,
+  .oss-ring::before {
+    animation-play-state: paused;
+  }
 }

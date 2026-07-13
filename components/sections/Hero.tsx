@@ -115,7 +115,7 @@ export default function Hero() {
     <section
       id="hero"
       ref={rootRef}
-      className="relative flex min-h-[100svh] items-center overflow-hidden pt-11"
+      className="relative flex min-h-[100svh] items-center overflow-hidden pt-12 sm:pt-11"
     >
       <div className="grid-field absolute inset-0" aria-hidden="true" />
       <HeroCanvas />
@@ -126,7 +126,7 @@ export default function Hero() {
         className="pointer-events-none absolute -right-40 -top-40 h-[480px] w-[480px] rounded-full bg-violet/10 blur-[140px]"
       />
 
-      <div data-hero-inner className="cx relative z-10 w-full py-24">
+      <div data-hero-inner className="cx relative z-10 w-full py-20 sm:py-24">
         {/* system path chip */}
         <div data-hero-fade className="mb-7 sm:mb-9">
           <p className="label inline-flex items-center gap-3 rounded-full border border-line bg-panel/60 px-4 py-2 text-cyan">
@@ -178,17 +178,18 @@ export default function Hero() {
         </ul>
 
         {/* CTAs */}
-        <div data-hero-fade className="mt-10 flex flex-wrap items-center gap-4">
-          <Magnetic>
-            <Button onClick={() => scrollToId("experience")}>
+        <div data-hero-fade className="mt-9 flex flex-col items-stretch gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+          <Magnetic className="w-full sm:w-auto">
+            <Button className="w-full sm:w-auto" onClick={() => scrollToId("experience")}>
               View deployment history
               <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">
                 →
               </span>
             </Button>
           </Magnetic>
-          <Magnetic>
+          <Magnetic className="w-full sm:w-auto">
             <Button
+              className="w-full sm:w-auto"
               variant="ghost"
               onClick={() => {
                 scrollToId("terminal");
@@ -217,7 +218,7 @@ export default function Hero() {
       <div
         data-hero-fade
         aria-hidden="true"
-        className="absolute bottom-7 left-1/2 -translate-x-1/2"
+        className="absolute bottom-7 left-1/2 hidden -translate-x-1/2 sm:block"
       >
         <div className="flex flex-col items-center gap-2 font-mono text-[10px] uppercase tracking-[0.24em] text-dim">
           scroll

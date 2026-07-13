@@ -23,7 +23,7 @@ export default function Stack() {
   );
 
   return (
-    <section id="stack" className="relative py-28 md:py-40">
+    <section id="stack" className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
           num="03"
@@ -49,7 +49,7 @@ export default function Stack() {
                   onClick={() => setFilter(g.id)}
                   data-cursor="hover"
                   className={cn(
-                    "rounded-full border px-4 py-1.5 font-mono text-[11px] uppercase tracking-[0.14em] transition-all duration-300",
+                    "min-h-11 rounded-full border px-4 py-2 font-mono text-[11px] uppercase tracking-[0.14em] transition-all duration-300",
                     active
                       ? "border-cyan/70 bg-cyan/10 text-cyan"
                       : "border-line text-mute hover:border-mute hover:text-ink"
@@ -82,9 +82,9 @@ export default function Stack() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={reduced ? undefined : { opacity: 0, y: -8 }}
                     transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-                    className="group grid grid-cols-[1fr_auto] items-center gap-3 px-5 py-4 transition-colors hover:bg-elev/60 md:grid-cols-[1.1fr_1.6fr_auto_auto] md:gap-4 md:px-6"
+                    className="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 py-4 transition-colors hover:bg-elev/60 sm:px-5 md:grid-cols-[1.1fr_1.6fr_auto_auto] md:gap-4 md:px-6"
                   >
-                    <span className="font-display text-[15px] font-medium text-ink transition-colors group-hover:text-cyan">
+                    <span className="min-w-0 truncate font-display text-[15px] font-medium text-ink transition-colors group-hover:text-cyan">
                       {item.name}
                     </span>
                     <span className="order-last col-span-2 text-[13px] leading-relaxed text-mute md:order-none md:col-span-1">
@@ -105,7 +105,7 @@ export default function Stack() {
               </AnimatePresence>
             </ul>
 
-            <div className="border-t border-line px-6 py-3 font-mono text-[10px] uppercase tracking-[0.18em] text-dim">
+            <div className="border-t border-line px-4 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-dim sm:px-6 sm:tracking-[0.18em]">
               {items.length} packages · 0 vulnerabilities reported
             </div>
           </div>

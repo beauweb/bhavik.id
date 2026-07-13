@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import type { ButtonHTMLAttributes, AnchorHTMLAttributes } from "react";
 
 const base =
-  "group inline-flex items-center gap-2.5 rounded-full px-6 py-3 font-mono text-[13px] uppercase tracking-[0.14em] transition-all duration-300 focus-visible:outline-none";
+  "group inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full px-6 py-3 font-mono text-[13px] uppercase tracking-[0.14em] transition-all duration-300 focus-visible:outline-none";
 
 const variants = {
   primary:

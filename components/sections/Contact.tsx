@@ -65,7 +65,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="relative overflow-hidden py-28 md:py-40">
+    <section id="contact" className="relative overflow-hidden py-20 md:py-28 lg:py-40">
       {/* ambient light */}
       <div
         aria-hidden="true"
@@ -94,7 +94,7 @@ export default function Contact() {
               onClick={onCopy}
               data-cursor="hover"
               aria-label={copied ? "Email copied" : "Copy email address"}
-              className="rounded-full border border-line p-3 text-mute transition-all hover:border-cyan/60 hover:text-cyan hover:shadow-glow-cyan"
+              className="flex min-h-11 min-w-11 items-center justify-center rounded-full border border-line p-3 text-mute transition-all hover:border-cyan/60 hover:text-cyan hover:shadow-glow-cyan"
             >
               {copied ? (
                 <Check size={16} className="text-neon" aria-hidden="true" />
@@ -151,7 +151,7 @@ export default function Contact() {
         </Reveal>
 
         {/* social grid — all seven channels */}
-        <ul className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <ul className="mt-12 grid gap-4 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {SOCIALS.map((s, i) => (
             <Reveal as="li" key={s.label} delay={(i % 4) * 0.06}>
               <a

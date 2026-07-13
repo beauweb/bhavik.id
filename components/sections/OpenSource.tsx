@@ -15,7 +15,7 @@ import { OSS, LINKS } from "@/lib/data/profile";
  */
 export default function OpenSource() {
   return (
-    <section id="oss" className="relative overflow-hidden py-28 md:py-40">
+    <section id="oss" className="relative overflow-hidden py-20 md:py-28 lg:py-40">
       {/* ambient */}
       <div
         aria-hidden="true"
@@ -32,7 +32,7 @@ export default function OpenSource() {
 
         <Reveal>
           <Spot className="oss-ring group rounded-2xl bg-panel">
-            <div className="relative grid gap-8 p-7 sm:p-10 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
+            <div className="relative grid gap-7 p-5 sm:gap-8 sm:p-10 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
               {/* left — the plugin */}
               <div>
                 <div className="flex flex-wrap items-center gap-3">

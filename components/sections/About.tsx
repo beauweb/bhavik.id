@@ -29,7 +29,7 @@ export default function About() {
   const current = EXPERIENCE[0];
 
   return (
-    <section id="profile" className="relative overflow-hidden py-28 md:py-40">
+    <section id="profile" className="relative overflow-hidden py-20 md:py-28 lg:py-40">
       {/* ambient violet wash behind the portrait */}
       <div
         aria-hidden="true"
@@ -44,7 +44,7 @@ export default function About() {
           desc={`One engineer, 12+ years of production systems — relentless problem-solver who never stops until every issue is resolved.`}
         />
 
-        <div className="grid items-start gap-12 lg:grid-cols-[minmax(0,440px)_1fr] lg:gap-20">
+        <div className="grid items-start gap-10 md:grid-cols-[minmax(0,0.8fr)_1fr] md:gap-10 lg:grid-cols-[minmax(0,440px)_1fr] lg:gap-20">
           {/* ---------------- portrait module ---------------- */}
           <Reveal>
             <TiltCard max={5} className="mx-auto w-full max-w-[440px] rounded-2xl">
@@ -129,8 +129,8 @@ export default function About() {
 
             {/* count-up telemetry */}
             <Reveal delay={0.2}>
-              <dl className="mt-10 grid grid-cols-3 divide-x divide-line border-y border-line">
-                <div className="px-4 py-6 first:pl-0 sm:px-6">
+              <dl className="mt-8 grid grid-cols-3 divide-x divide-line border-y border-line sm:mt-10">
+                <div className="min-w-0 px-3 py-5 first:pl-0 sm:px-6 sm:py-6">
                   <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-dim">
                     Years shipped
                   </dt>
@@ -138,7 +138,7 @@ export default function About() {
                     <CountUp to={12} suffix="+" />
                   </dd>
                 </div>
-                <div className="px-4 py-6 sm:px-6">
+                <div className="min-w-0 px-3 py-5 sm:px-6 sm:py-6">
                   <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-dim">
                     Typing Speed
                   </dt>
@@ -147,7 +147,7 @@ export default function About() {
                     <span className="ml-1 font-mono text-base font-normal text-mute">WPM</span>
                   </dd>
                 </div>
-                <div className="px-4 py-6 sm:px-6">
+                <div className="min-w-0 px-3 py-5 sm:px-6 sm:py-6">
                   <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-dim">
                     Accuracy
                   </dt>

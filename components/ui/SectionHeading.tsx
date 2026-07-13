@@ -22,7 +22,7 @@ export default function SectionHeading({
   className,
 }: SectionHeadingProps) {
   return (
-    <div className={cn("mb-12 max-w-2xl md:mb-16", className)}>
+    <div className={cn("mb-10 max-w-2xl md:mb-12 lg:mb-16", className)}>
       <Reveal>
         <p className="label flex items-center gap-3 text-cyan">
           <span className="text-mute">[{num}]</span>
@@ -31,7 +31,7 @@ export default function SectionHeading({
         </p>
       </Reveal>
       <Reveal delay={0.08}>
-        <h2 className="mt-5 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl md:text-6xl">
+        <h2 className="mt-5 font-display text-[clamp(2.25rem,7vw,3.75rem)] font-semibold tracking-tight text-ink">
           {title}
         </h2>
       </Reveal>

@@ -38,7 +38,7 @@ export default function HeroCanvas() {
     let dpr = 1;
     const mouse = { x: -9999, y: -9999, active: false };
 
-    const LINK = 110;
+    const LINK = coarse ? 88 : 110;
     const MOUSE_LINK = 180;
 
     function resize() {
@@ -53,8 +53,10 @@ export default function HeroCanvas() {
     }
 
     function seed() {
-      const divisor = coarse ? 30000 : 20000;
-      const count = Math.max(36, Math.min(120, Math.floor((w * h) / divisor)));
+      const divisor = coarse ? 46000 : 20000;
+      const min = coarse ? 20 : 36;
+      const max = coarse ? 52 : 120;
+      const count = Math.max(min, Math.min(max, Math.floor((w * h) / divisor)));
       nodes = Array.from({ length: count }, () => ({
         x: Math.random() * w,
         y: Math.random() * h,

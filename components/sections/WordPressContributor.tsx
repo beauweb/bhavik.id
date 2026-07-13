@@ -16,7 +16,7 @@ import { WORDPRESS_CONTRIBUTOR, LINKS } from "@/lib/data/profile";
  */
 export default function WordPressContributor() {
   return (
-    <section id="wordpress" className="relative overflow-hidden py-28 md:py-40">
+    <section id="wordpress" className="relative overflow-hidden py-20 md:py-28 lg:py-40">
       {/* ambient light */}
       <div
         aria-hidden="true"
@@ -35,7 +35,7 @@ export default function WordPressContributor() {
         <Reveal>
           <div className="mb-8">
             <TiltCard>
-              <Spot className="hud group rounded-2xl bg-panel p-8 md:p-10">
+              <Spot className="hud group rounded-2xl bg-panel p-6 md:p-10">
                 <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-8">
                   {/* Avatar placeholder - using initials */}
                   <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl border border-line bg-elev text-2xl font-semibold text-cyan transition-transform duration-500 group-hover:scale-105">
@@ -113,7 +113,7 @@ export default function WordPressContributor() {
             </p>
             <TiltCard>
               <Spot className="hud group rounded-2xl bg-panel">
-                <div className="grid gap-8 p-7 sm:p-10 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
+                <div className="grid gap-7 p-5 sm:gap-8 sm:p-10 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
                   {/* Plugin details */}
                   <div>
                     <div className="flex flex-wrap items-center gap-3">
@@ -197,7 +197,7 @@ export default function WordPressContributor() {
               <div className="space-y-8">
                 {WORDPRESS_CONTRIBUTOR.timeline.map((item, i) => (
                   <Reveal key={item.id} delay={i * 0.06}>
-                    <div className="relative flex gap-6">
+                    <div className="relative flex gap-4 sm:gap-6">
                       {/* Dot */}
                       <div className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center md:h-10 md:w-10">
                         <span className="absolute h-3 w-3 rounded-full bg-cyan shadow-glow-cyan" />

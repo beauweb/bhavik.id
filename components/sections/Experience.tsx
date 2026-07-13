@@ -77,7 +77,7 @@ export default function Experience() {
   const current = EXPERIENCE[active] ?? EXPERIENCE[0];
 
   return (
-    <section id="experience" ref={sectionRef} className="relative py-28 md:py-40">
+    <section id="experience" ref={sectionRef} className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
           num="06"
@@ -168,7 +168,7 @@ export default function Experience() {
                         }
                       }}
                       className={cn(
-                        "hud shine relative cursor-pointer p-6 transition-all duration-500 sm:p-8",
+                        "hud shine relative cursor-pointer touch-manipulation p-5 transition-all duration-500 sm:p-8",
                         "focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan/60",
                         isActive
                           ? "border-cyan/40 bg-elev/80"
