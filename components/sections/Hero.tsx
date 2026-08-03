@@ -157,7 +157,7 @@ export default function Hero() {
           className="mt-7 max-w-xl text-base leading-relaxed text-mute sm:text-lg"
         >
           {PROFILE.tagline}{" "}
-          <span className="font-semibold text-ink">12+ years in production</span>
+          <span className="font-semibold text-ink">11+ years in production</span>
           {" "}— {PROFILE.location}.
         </p>
 

@@ -61,7 +61,7 @@ export default function About() {
           num="01"
           path="profile"
           title="The operator"
-          desc={`One engineer, 12+ years of production systems — relentless problem-solver who never stops until every issue is resolved.`}
+          desc={`One engineer, 11+ years of production systems — relentless problem-solver who never stops until every issue is resolved.`}
         />
 
         <div className="grid items-start gap-10 md:grid-cols-[minmax(0,0.8fr)_1fr] md:gap-10 lg:grid-cols-[minmax(0,440px)_1fr] lg:gap-20">

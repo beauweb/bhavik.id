@@ -23,7 +23,7 @@ const TERMINAL_FAQS = [
   {
     question: "Who is Bhavik Panchal?",
     answer:
-      "Bhavik Panchal is a Senior Software Engineer and WordPress Architect in Ahmedabad with 12+ years of production experience across enterprise WordPress, AWS, Linux, and performance engineering.",
+      "Bhavik Panchal is a Senior Software Engineer and WordPress Architect in Ahmedabad with 11+ years of production experience across enterprise WordPress, AWS, Linux, and performance engineering.",
   },
   {
     question: "What does Bhavik specialize in?",

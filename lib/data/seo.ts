@@ -5,7 +5,7 @@
 export const SEO = {
   title: "Bhavik Panchal | Senior Software Engineer & WordPress Architect",
   description:
-    "Official terminal interface of Bhavik Panchal. 12+ years deploying enterprise WordPress platforms, AWS/Linux cloud architecture, performance optimization, and custom plugins.",
+    "Official terminal interface of Bhavik Panchal. 11+ years deploying enterprise WordPress platforms, AWS/Linux cloud architecture, performance optimization, and custom plugins.",
   keywords: [
     "Bhavik Panchal",
     "Bhavik",

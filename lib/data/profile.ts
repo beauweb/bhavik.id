@@ -4,7 +4,7 @@
  * Edit here — sections, palette, terminal, and CV links update together.
  */
 
-export const CAREER_START = 2014; // CV: first role, Samcom Technobrains, 2014
+export const CAREER_START = 2015; // CV: first role, Samcom Technobrains, 2014
 
 export function yearsSince(year: number = CAREER_START): number {
   return Math.max(1, new Date().getFullYear() - year);
@@ -27,7 +27,7 @@ export const PROFILE = {
   cvPath: "/Bhavik-Panchal-CV.pdf",
   // Summary shown in the About/Profile section
   summary: [
-    `12+ years building things that don't break. I work at the intersection of WordPress engineering, cloud infrastructure, and performance — owning problems end to end, from architecture to deployment.`,
+    `11+ years building things that don't break. I work at the intersection of WordPress engineering, cloud infrastructure, and performance — owning problems end to end, from architecture to deployment.`,
     "I'm a WordPress Core Contributor, open-source plugin author, and the kind of engineer who doesn't leave a problem unresolved. Give me a hard challenge and I'll stay at it until it's done — that's not a claim, it's how I'm built.",
   ],
   languages: ["English", "Hindi", "Gujarati"], // CV: Fluent Typing Speed section
@@ -343,7 +343,7 @@ export const STACK: StackItem[] = [
   { name: "React.js", note: "component-driven SPAs — state, props, virtual DOM", group: "frontend" },
   { name: "JavaScript / jQuery", note: "interactive frontends and AJAX data flows", group: "frontend" },
   { name: "HTML / CSS", note: "responsive layouts and UI implementation", group: "frontend" },
-  { name: "AWS", note: "EC2 · S3 · RDS · Lambda · LightSail — 12+ yrs in production", group: "infrastructure" },
+  { name: "AWS", note: "EC2 · S3 · RDS · Lambda · LightSail — 11+ yrs in production", group: "infrastructure" },
   { name: "Linux", note: "server administration, shell scripting, hardening", group: "infrastructure" },
   { name: "Networking", note: "infrastructure, configuration, troubleshooting", group: "infrastructure" },
   { name: "MySQL", note: "schema design, storage, query performance", group: "data" },
