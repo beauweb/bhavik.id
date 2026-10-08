@@ -98,25 +98,6 @@ export const LINKS = {
   },
 } as const;
 
-/** Published open-source work — verified on WordPress.org. */
-export const OSS = {
-  name: "Frozzer",
-  tag: "Disable Updates & Update Control",
-  version: "1.1.0",
-  url: "https://wordpress.org/plugins/frozzer/",
-  profileUrl: LINKS.wordpress.url,
-  // Straight from the plugin's WordPress.org listing
-  desc: "A free update-control plugin that freezes WordPress core, plugin, and theme updates — globally with one click, or per individual item. Ships with an activity log, dashboard status widget, colour-coded admin-bar indicator, settings export/import, and WP-CLI support.",
-  audience: "Built for agencies, developers, and site owners who decide exactly when updates happen.",
-  features: [
-    "global & per-item freeze",
-    "activity log",
-    "admin-bar status",
-    "WP-CLI",
-    "settings export/import",
-  ],
-} as const;
-
 /** WordPress.org Open Source Contributor profile and achievements */
 export const WORDPRESS_CONTRIBUTOR = {
   username: "beaubhavik",
@@ -144,15 +125,6 @@ export const WORDPRESS_CONTRIBUTOR = {
     },
   ],
   
-  // Featured plugin
-  featuredPlugin: {
-    name: "Frozzer – Update Control",
-    slug: "frozzer",
-    description: "A lightweight plugin that gives administrators fine-grained control over WordPress core, plugin and theme updates.",
-    url: "https://wordpress.org/plugins/frozzer/",
-    version: "1.1.0",
-  },
-  
   // Open source journey timeline
   timeline: [
     {
@@ -160,12 +132,6 @@ export const WORDPRESS_CONTRIBUTOR = {
       year: 2014,
       label: "Started contributing to WordPress",
       description: "Began professional WordPress development journey",
-    },
-    {
-      id: "plugin-dev",
-      year: 2020,
-      label: "Published Frozzer",
-      description: "Released first official WordPress.org plugin",
     },
     {
       id: "plugin-badge",
@@ -367,11 +333,10 @@ export const SECTIONS = [
   { id: "profile", label: "Profile", num: "01" },
   { id: "capabilities", label: "Capabilities", num: "02" },
   { id: "stack", label: "Stack", num: "03" },
-  { id: "oss", label: "Open Source", num: "04" },
-  { id: "wordpress", label: "WordPress.org", num: "05" },
-  { id: "experience", label: "History", num: "06" },
-  { id: "terminal", label: "Terminal", num: "07" },
-  { id: "contact", label: "Connect", num: "08" },
+  { id: "wordpress", label: "WordPress.org", num: "04" },
+  { id: "experience", label: "History", num: "05" },
+  { id: "terminal", label: "Terminal", num: "06" },
+  { id: "contact", label: "Connect", num: "07" },
 ] as const;
 
 export type SectionId = (typeof SECTIONS)[number]["id"];

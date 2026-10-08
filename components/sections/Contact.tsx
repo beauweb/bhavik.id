@@ -35,7 +35,7 @@ const SOCIALS = [
 ];
 
 /**
- * [08] ~/contact — "Establish connection".
+ * [07] ~/contact — "Establish connection".
  * The email is the hero of this section: giant, glitching on hover,
  * one tap to copy. Seven channels below it, each a spotlight card.
  */
@@ -74,7 +74,7 @@ export default function Contact() {
 
       <div className="cx relative">
         <SectionHeading
-          num="08"
+          num="07"
           path="contact"
           title="Establish connection"
           desc="Currently operating from Ahmedabad. Open to hard problems, serious platforms, and teams that care about speed."

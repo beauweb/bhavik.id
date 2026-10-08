@@ -29,19 +29,12 @@ Senior Software Engineer with 12+ years of production experience across enterpri
 - CI/CD & Automation: GitLab CI/CD pipelines, automated build/deploy workflows, Git-based collaboration
 - Frontend: React.js, JavaScript/jQuery, HTML/CSS, Node.js
 
-## Open Source — Frozzer (WordPress.org)
-
-Frozzer – Update Control (v1.1.0, live on WordPress.org) is a free plugin that freezes WordPress core, plugin, and theme updates — globally or per individual item. Features: activity log, dashboard status widget, colour-coded admin-bar indicator, settings export/import, and WP-CLI support.
-
-- WordPress.org listing: https://wordpress.org/plugins/frozzer/
-- Author profile: https://profiles.wordpress.org/beaubhavik/
-
 ## Open Source Timeline
 
 - 2014 — Began professional WordPress development
-- 2020 — Published Frozzer, first WordPress.org plugin; earned Plugin Developer badge
+- 2020 — Earned Plugin Developer badge on WordPress.org
 - 2022 — Began contributing to WordPress Core
-- 2026 — Active WordPress Core Contributor and plugin maintainer
+- 2026 — Active WordPress Core Contributor
 
 ## Career Timeline
 

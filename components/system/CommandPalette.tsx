@@ -12,14 +12,13 @@ import {
   Github,
   Linkedin,
   MessageCircle,
-  Package,
   Phone,
   Sparkles,
   SquareTerminal,
   Twitter,
   Newspaper,
 } from "lucide-react";
-import { PROFILE, LINKS, OSS, SECTIONS } from "@/lib/data/profile";
+import { PROFILE, LINKS, SECTIONS } from "@/lib/data/profile";
 import { cn, copyText, emit, on, scrollToId } from "@/lib/utils";
 
 type Command = {
@@ -240,18 +239,6 @@ export default function CommandPalette() {
         run: () => {
           close();
           window.open(LINKS.wordpress.url, "_blank", "noopener");
-        },
-      },
-      {
-        id: "open-frozzer",
-        group: "Actions",
-        label: `Open ${OSS.name} plugin`,
-        hint: "wordpress.org/plugins",
-        keywords: "frozzer plugin open source wordpress updates",
-        icon: <Package size={15} />,
-        run: () => {
-          close();
-          window.open(OSS.url, "_blank", "noopener");
         },
       },
       {

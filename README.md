@@ -38,7 +38,7 @@ components/
   system/             Preloader · StatusBar (w/ scroll progress) · Cursor ·
                       SectionNav · CommandPalette · SmoothScroll (Lenis + GSAP)
   sections/           Hero (+ canvas field) · About (holo portrait) ·
-                      Capabilities · Stack · OpenSource (Frozzer) ·
+                      Capabilities · Stack · WordPressContributor ·
                       Experience · Terminal · Contact · Footer
   ui/                 Reveal · Magnetic · Button · SectionHeading · TiltCard ·
                       CountUp · Scramble · Marquee · Spot(light)
@@ -67,7 +67,7 @@ Everything a visitor reads lives in **`lib/data/profile.ts`** — name, tagline,
 
 - **Boot sequence** — ~1.4 s terminal boot, once per session (`sessionStorage`), skipped for reduced-motion users. Emits `os:booted`; the hero entrance waits for it.
 - **⌘K / Ctrl+K palette** — navigate sections, copy email/phone, download the CV, open profiles, focus the terminal, toggle the background field.
-- **Terminal (section 06)** — `help`, `whoami`, `neofetch`, `uptime`, `stack`, `history`, `contact`, `cv`, `frozzer`, `ls`, `ping`, `open github|linkedin|x|mastodon|wordpress|site|plugin`, `echo`, `date`, `clear`, and `sudo hire-bhavik`. Command history on ↑/↓.
+- **Terminal (section 06)** — `help`, `whoami`, `neofetch`, `uptime`, `stack`, `history`, `contact`, `cv`, `ls`, `ping`, `open github|linkedin|x|mastodon|wordpress|site`, `echo`, `date`, `clear`, and `sudo hire-bhavik`. Command history on ↑/↓.
 - **Hero field** — Canvas 2D node network that links to the cursor; pauses offscreen and on hidden tabs; renders one static frame under reduced motion; removable via the palette.
 
 ## Performance & accessibility notes
@@ -85,9 +85,8 @@ Everything a visitor reads lives in **`lib/data/profile.ts`** — name, tagline,
 - Holographic portrait: 3D tilt, scanline sweep, live status chips
 - Count-up telemetry, text-scramble decrypt labels
 - Cursor-tracked spotlight + shine sweeps on every card
-- Animated conic ring on the featured Frozzer card
 - Page scroll progress in the status bar; glitch-hover contact email
 
 ## Honesty guarantee
 
-Nothing on this site is invented. Every company, date, skill, and claim traces back to Bhavik's CV plus his published, verifiable work (Frozzer on WordPress.org). The CV lists no individual client projects, so there is no projects section — `lib/data/projects.ts` is ready the day that changes.
+Nothing on this site is invented. Every company, date, skill, and claim traces back to Bhavik's CV plus his public WordPress.org contributor profile. The CV lists no individual client projects, so there is no projects section — `lib/data/projects.ts` is ready the day that changes.

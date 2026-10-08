@@ -17,7 +17,6 @@ export const SEO = {
     "AWS Linux Systems Engineer",
     "Core Web Vitals Specialist",
     "WordPress Core Contributor",
-    "Frozzer Plugin WP-CLI",
   ],
   alternateNames: ["Bhavik", "Bhavik ID", "beaubhavik", "bhavikdev"],
   contextualRoles: [
@@ -35,6 +34,5 @@ export const SEO = {
     "Core Web Vitals & Google PageSpeed Optimization",
     "RESTful API Design & Third-Party Integration",
     "GitLab CI/CD Pipeline Automation",
-    "Frozzer WordPress Plugin (Update Control, WP-CLI support) — Author",
   ],
 } as const;

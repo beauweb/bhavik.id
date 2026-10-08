@@ -10,7 +10,7 @@ import { EXPERIENCE, spanLabel } from "@/lib/data/profile";
 import { cn } from "@/lib/utils";
 
 /**
- * [06] ~/experience — "Deployment History".
+ * [05] ~/experience — "Deployment History".
  *
  * Desktop: left column pins while release cards scroll on the right.
  * Clicking a right-side card also updates the left panel instantly.
@@ -80,7 +80,7 @@ export default function Experience() {
     <section id="experience" ref={sectionRef} className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
-          num="06"
+          num="05"
           path="experience"
           title="Deployment history"
           desc="Seven production releases since 2014 — every role, every company, straight from the changelog."

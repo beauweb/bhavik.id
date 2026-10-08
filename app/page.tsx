@@ -1,6 +1,5 @@
 import Hero from "@/components/sections/Hero";
 import Marquee from "@/components/ui/Marquee";
-import OpenSource from "@/components/sections/OpenSource";
 import WordPressContributor from "@/components/sections/WordPressContributor";
 import About from "@/components/sections/About";
 import Capabilities from "@/components/sections/Capabilities";
@@ -19,7 +18,6 @@ export default function Home() {
         <About />
         <Capabilities />
         <Stack />
-        <OpenSource />
         <WordPressContributor />
         <Experience />
         <Terminal />

@@ -6,7 +6,6 @@ import Reveal from "@/components/ui/Reveal";
 import {
   PROFILE,
   LINKS,
-  OSS,
   OS_VERSION,
   STACK,
   EXPERIENCE,
@@ -55,9 +54,8 @@ function buildHelp(): string[] {
     "  contact       contact details and WhatsApp chat",
     "  whatsapp      start a secure WhatsApp chat",
     "  cv            download the CV (pdf)",
-    "  frozzer       the WordPress.org plugin",
     "  neofetch      system information",
-    "  open <x>      github|linkedin|medium|x|wordpress|dailydev|plugin",
+    "  open <x>      github|linkedin|medium|x|wordpress|dailydev",
     "  ls            list sections",
     "  ping          latency check",
     "  clear         wipe the screen",
@@ -66,7 +64,7 @@ function buildHelp(): string[] {
 }
 
 /**
- * [05] ~/terminal — not a gimmick: every command answers a question a
+ * [06] ~/terminal — not a gimmick: every command answers a question a
  * recruiter or engineer actually has, from the same data layer that
  * renders the rest of the site.
  */
@@ -192,7 +190,6 @@ export default function Terminal() {
             { type: "out", text: `  host      ${PROFILE.location}` },
             { type: "out", text: `  shell     wordpress · php · node` },
             { type: "out", text: `  typing    ${PROFILE.typingSkills.speed}+ wpm · ${PROFILE.typingSkills.accuracy}% accuracy · 3 langs` },
-            { type: "out", text: `  plugin    ${OSS.name.toLowerCase()} @ wordpress.org` },
             { type: "out", text: `  contact   ${PROFILE.email}` }
           );
           break;
@@ -243,14 +240,6 @@ export default function Terminal() {
           }
           break;
 
-        case "frozzer":
-          out.push(
-            { type: "ok", text: `${OSS.name} v${OSS.version} — ${OSS.tag}` },
-            { type: "out", text: OSS.desc },
-            { type: "out", text: `→ ${OSS.url}` }
-          );
-          break;
-
         case "open": {
           const target = args[0];
           const map: Record<string, string> = {
@@ -262,14 +251,12 @@ export default function Terminal() {
             mastodon: LINKS.mastodon.url,
             wordpress: LINKS.wordpress.url,
             dailydev: LINKS.dailydev.url,
-            plugin: OSS.url,
-            frozzer: OSS.url,
           };
           if (target && map[target]) {
             out.push({ type: "ok", text: `opening ${target} …` });
             window.open(map[target], "_blank", "noopener");
           } else {
-            out.push({ type: "err", text: "usage: open github|linkedin|medium|x|wordpress|dailydev|plugin" });
+            out.push({ type: "err", text: "usage: open github|linkedin|medium|x|wordpress|dailydev" });
           }
           break;
         }
@@ -316,7 +303,7 @@ export default function Terminal() {
     <section id="terminal" className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
-          num="07"
+          num="06"
           path="terminal"
           title="Talk to the system"
           desc="A real shell over the same data that renders this site. Linux terminal mastery — command-line operations, shell scripting, and system administration."
@@ -390,7 +377,7 @@ export default function Terminal() {
             {/* hint bar */}
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-dim sm:px-5">
               <span>try:</span>
-              {["whoami", "neofetch", "frozzer", "sudo hire-bhavik"].map((c) => (
+              {["whoami", "neofetch", "sudo hire-bhavik"].map((c) => (
                 <button
                   key={c}
                   onClick={(e) => {

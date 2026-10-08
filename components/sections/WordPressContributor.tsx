@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink, Code, Package, User, Calendar } from "lucide-react";
+import { Code, Package, User, Calendar } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 import Spot from "@/components/ui/Spot";
@@ -10,9 +10,9 @@ import TiltCard from "@/components/ui/TiltCard";
 import { WORDPRESS_CONTRIBUTOR, LINKS } from "@/lib/data/profile";
 
 /**
- * [05] ~/wordpress.org — WordPress Core Contributor & Plugin Developer.
- * Showcases official WordPress.org contributions, badges, featured plugin,
- * and open source journey timeline.
+ * [04] ~/wordpress.org — WordPress Core Contributor & Plugin Developer.
+ * Showcases official WordPress.org contributions, badges, and the open
+ * source journey timeline.
  */
 export default function WordPressContributor() {
   return (
@@ -25,7 +25,7 @@ export default function WordPressContributor() {
 
       <div className="cx relative">
         <SectionHeading
-          num="05"
+          num="04"
           path="open-source"
           title="Building WordPress Beyond Client Projects"
           desc={WORDPRESS_CONTRIBUTOR.description}
@@ -104,81 +104,6 @@ export default function WordPressContributor() {
             </Reveal>
           ))}
         </div>
-
-        {/* Featured Plugin */}
-        <Reveal delay={0.16}>
-          <div className="mb-12">
-            <p className="label mb-6 text-cyan">
-              <span className="text-mute">—</span> featured plugin
-            </p>
-            <TiltCard>
-              <Spot className="hud group rounded-2xl bg-panel">
-                <div className="grid gap-7 p-5 sm:gap-8 sm:p-10 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
-                  {/* Plugin details */}
-                  <div>
-                    <div className="flex flex-wrap items-center gap-3">
-                      <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-line bg-elev text-cyan transition-transform duration-500 group-hover:rotate-[25deg]">
-                        <Package size={20} aria-hidden="true" />
-                      </span>
-                      <h3 className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-                        {WORDPRESS_CONTRIBUTOR.featuredPlugin.name}
-                      </h3>
-                      <span className="rounded-md border border-cyan/40 bg-cyan/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.16em] text-cyan">
-                        v{WORDPRESS_CONTRIBUTOR.featuredPlugin.version}
-                      </span>
-                    </div>
-
-                    <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-mute">
-                      {WORDPRESS_CONTRIBUTOR.featuredPlugin.description}
-                    </p>
-
-                    <div className="mt-8">
-                      <Magnetic>
-                        <ButtonLink
-                          href={WORDPRESS_CONTRIBUTOR.featuredPlugin.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <ExternalLink size={14} aria-hidden="true" />
-                          View Plugin
-                        </ButtonLink>
-                      </Magnetic>
-                    </div>
-                  </div>
-
-                  {/* Code preview */}
-                  <div
-                    aria-hidden="true"
-                    className="hidden select-none rounded-xl border border-line bg-bg/60 p-5 font-mono text-[11.5px] leading-7 lg:block"
-                  >
-                    <p className="mb-3 text-dim"># wp-admin/update-core.php</p>
-                    <p className="text-mute">
-                      core&nbsp;&nbsp;&nbsp;&nbsp;6.9 → 7.0{" "}
-                      <span className="text-cyan">❄ frozen</span>
-                    </p>
-                    <p className="text-mute">
-                      plugins&nbsp;&nbsp;14 pending{" "}
-                      <span className="text-cyan">❄ frozen</span>
-                    </p>
-                    <p className="text-mute">
-                      themes&nbsp;&nbsp;&nbsp;2 pending{" "}
-                      <span className="text-cyan">❄ frozen</span>
-                    </p>
-                    <p className="mt-4 text-dim">$ wp frozzer status</p>
-                    <p className="text-neon">
-                      ● updates on your schedule — not WordPress&apos;s
-                    </p>
-                    <p className="mt-4 text-dim">$ wp frozzer unfreeze --all</p>
-                    <p className="text-mute">
-                      3 items thawed <span className="text-neon">✓</span>
-                    </p>
-                    <span className="caret" />
-                  </div>
-                </div>
-              </Spot>
-            </TiltCard>
-          </div>
-        </Reveal>
 
         {/* Open Source Journey Timeline */}
         <Reveal delay={0.24}>

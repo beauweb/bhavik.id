@@ -319,42 +319,6 @@ body {
   animation-play-state: paused;
 }
 
-/* animated conic ring for the featured OSS card */
-.oss-ring {
-  position: relative;
-}
-.oss-ring::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  padding: 1px;
-  background: conic-gradient(
-    from var(--ring, 0deg),
-    rgba(65, 232, 255, 0.7),
-    rgba(157, 140, 255, 0.25) 30%,
-    rgba(28, 36, 52, 0.9) 50%,
-    rgba(61, 255, 162, 0.5) 75%,
-    rgba(65, 232, 255, 0.7)
-  );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  animation: ringspin 7s linear infinite;
-  pointer-events: none;
-}
-@property --ring {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-@keyframes ringspin {
-  to { --ring: 360deg; }
-}
-@supports not (background: conic-gradient(from var(--ring, 0deg), #000, #fff)) {
-  .oss-ring::before { animation: none; }
-}
-
 /* subtle glitch on hover for the giant contact email */
 @keyframes glitchshift {
   0%, 100% { text-shadow: none; }
