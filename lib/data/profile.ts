@@ -27,8 +27,8 @@ export const PROFILE = {
   cvPath: "/Bhavik-Panchal-CV.pdf",
   // Summary shown in the About/Profile section
   summary: [
-    `11+ years building things that don't break. I work at the intersection of WordPress engineering, cloud infrastructure, and performance — owning problems end to end, from architecture to deployment.`,
-    "I'm a WordPress Core Contributor, open-source plugin author, and the kind of engineer who doesn't leave a problem unresolved. Give me a hard challenge and I'll stay at it until it's done — that's not a claim, it's how I'm built.",
+    `11+ years building things that don't break. I work at the intersection of WordPress engineering, browser extensions, cloud infrastructure, and performance — owning problems end to end, from architecture to deployment.`,
+    "I'm a WordPress Core Contributor, Chrome Web Store extension author, and the kind of engineer who doesn't leave a problem unresolved. Give me a hard challenge and I'll stay at it until it's done — that's not a claim, it's how I'm built.",
   ],
   languages: ["English", "Hindi", "Gujarati"], // CV: Fluent Typing Speed section
   
@@ -95,6 +95,11 @@ export const LINKS = {
     label: "Discord",
     handle: "direct message",
     url: "https://discord.com/users/1293830452507049996",
+  },
+  chromeStore: {
+    label: "Chrome Web Store",
+    handle: "bhavik panchal",
+    url: "https://chromewebstore.google.com/search/bhavik%20panchal",
   },
 } as const;
 
@@ -334,9 +339,10 @@ export const SECTIONS = [
   { id: "capabilities", label: "Capabilities", num: "02" },
   { id: "stack", label: "Stack", num: "03" },
   { id: "wordpress", label: "WordPress.org", num: "04" },
-  { id: "experience", label: "History", num: "05" },
-  { id: "terminal", label: "Terminal", num: "06" },
-  { id: "contact", label: "Connect", num: "07" },
+  { id: "extensions", label: "Extensions", num: "05" },
+  { id: "experience", label: "History", num: "06" },
+  { id: "terminal", label: "Terminal", num: "07" },
+  { id: "contact", label: "Connect", num: "08" },
 ] as const;
 
 export type SectionId = (typeof SECTIONS)[number]["id"];

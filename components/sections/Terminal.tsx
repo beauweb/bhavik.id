@@ -12,6 +12,7 @@ import {
   SECTIONS,
   yearsSince,
 } from "@/lib/data/profile";
+import { CHROME_EXTENSIONS } from "@/lib/data/extensions";
 import { on, scrollToId } from "@/lib/utils";
 
 type Line = { type: "in" | "out" | "ok" | "err"; text: string };
@@ -27,7 +28,7 @@ const TERMINAL_FAQS = [
   {
     question: "What does Bhavik specialize in?",
     answer:
-      "His work includes enterprise WordPress architecture, custom plugins, Next.js, AWS infrastructure, Linux server hardening, WP-CLI integrations, Core Web Vitals optimization, and CI/CD automation.",
+      "His work includes enterprise WordPress architecture, 4 published Chrome extensions (Paneward, TabRelief, IP Monitor, Smart Download), Next.js, AWS infrastructure, Linux server hardening, WP-CLI integrations, Core Web Vitals optimization, and CI/CD automation.",
   },
   {
     question: "How can I contact Bhavik?",
@@ -50,12 +51,13 @@ function buildHelp(): string[] {
     "  uptime        years in production",
     "  typing        professional typing statistics",
     "  stack         installed packages",
+    "  extensions    showcase 4 published chrome extensions",
     "  history       deployment history",
     "  contact       contact details and WhatsApp chat",
     "  whatsapp      start a secure WhatsApp chat",
     "  cv            download the CV (pdf)",
     "  neofetch      system information",
-    "  open <x>      github|linkedin|medium|x|wordpress|dailydev",
+    "  open <x>      github|linkedin|medium|x|wordpress|dailydev|extensions",
     "  ls            list sections",
     "  ping          latency check",
     "  clear         wipe the screen",
@@ -240,8 +242,25 @@ export default function Terminal() {
           }
           break;
 
+        case "extensions":
+        case "cws":
+          out.push(
+            { type: "ok", text: "Chrome Web Store Published Extensions by Bhavik Panchal:" },
+            { type: "out", text: "" }
+          );
+          CHROME_EXTENSIONS.forEach((ext) => {
+            out.push(
+              { type: "ok", text: `  ● ${ext.name} (${ext.version})` },
+              { type: "out", text: `    Users: ${ext.users}  |  Rating: ★ ${ext.rating}  |  Status: ${ext.status}` },
+              { type: "out", text: `    ${ext.tagline}` },
+              { type: "out", text: `    CWS Link: ${ext.storeUrl}` },
+              { type: "out", text: "" }
+            );
+          });
+          break;
+
         case "open": {
-          const target = args[0];
+          const target = args[0]?.toLowerCase();
           const map: Record<string, string> = {
             github: LINKS.github.url,
             linkedin: LINKS.linkedin.url,
@@ -251,12 +270,21 @@ export default function Terminal() {
             mastodon: LINKS.mastodon.url,
             wordpress: LINKS.wordpress.url,
             dailydev: LINKS.dailydev.url,
+            paneward: CHROME_EXTENSIONS[0].storeUrl,
+            tabrelief: CHROME_EXTENSIONS[1].storeUrl,
+            "ip-monitor": CHROME_EXTENSIONS[2].storeUrl,
+            "smart-download": CHROME_EXTENSIONS[3].storeUrl,
+            extensions: CHROME_EXTENSIONS[0].storeUrl,
+            cws: CHROME_EXTENSIONS[0].storeUrl,
           };
           if (target && map[target]) {
             out.push({ type: "ok", text: `opening ${target} …` });
             window.open(map[target], "_blank", "noopener");
           } else {
-            out.push({ type: "err", text: "usage: open github|linkedin|medium|x|wordpress|dailydev" });
+            out.push({
+              type: "err",
+              text: "usage: open github|linkedin|medium|x|wordpress|dailydev|paneward|tabrelief|ip-monitor|smart-download|extensions",
+            });
           }
           break;
         }
@@ -303,7 +331,7 @@ export default function Terminal() {
     <section id="terminal" className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
-          num="06"
+          num="07"
           path="terminal"
           title="Talk to the system"
           desc="A real shell over the same data that renders this site. Linux terminal mastery — command-line operations, shell scripting, and system administration."

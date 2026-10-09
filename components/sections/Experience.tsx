@@ -80,7 +80,7 @@ export default function Experience() {
     <section id="experience" ref={sectionRef} className="relative py-20 md:py-28 lg:py-40">
       <div className="cx">
         <SectionHeading
-          num="05"
+          num="06"
           path="experience"
           title="Deployment history"
           desc="Seven production releases since 2014 — every role, every company, straight from the changelog."

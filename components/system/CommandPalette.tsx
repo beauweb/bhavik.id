@@ -7,6 +7,7 @@ import {
   AtSign,
   Blocks,
   BookOpen,
+  Chrome,
   Compass,
   ExternalLink,
   Github,
@@ -19,6 +20,7 @@ import {
   Newspaper,
 } from "lucide-react";
 import { PROFILE, LINKS, SECTIONS } from "@/lib/data/profile";
+import { CHROME_EXTENSIONS } from "@/lib/data/extensions";
 import { cn, copyText, emit, on, scrollToId } from "@/lib/utils";
 
 type Command = {
@@ -263,6 +265,54 @@ export default function CommandPalette() {
         run: () => {
           close();
           window.open(LINKS.discord.url, "_blank", "noopener");
+        },
+      },
+      {
+        id: "open-paneward",
+        group: "Actions",
+        label: "Paneward — Browser Privacy Lock",
+        hint: "Chrome Extension",
+        keywords: "paneward privacy lock password pin chrome extension",
+        icon: <Chrome size={15} />,
+        run: () => {
+          close();
+          window.open(CHROME_EXTENSIONS[0].storeUrl, "_blank", "noopener");
+        },
+      },
+      {
+        id: "open-tabrelief",
+        group: "Actions",
+        label: "TabRelief — One-Click Tab Relief",
+        hint: "Chrome Extension",
+        keywords: "tabrelief tab relief memory discard chrome extension",
+        icon: <Chrome size={15} />,
+        run: () => {
+          close();
+          window.open(CHROME_EXTENSIONS[1].storeUrl, "_blank", "noopener");
+        },
+      },
+      {
+        id: "open-ip-monitor",
+        group: "Actions",
+        label: "IP Address Monitor & Change Alerts",
+        hint: "405+ users · Chrome Extension",
+        keywords: "ip address monitor change alerts vpn network chrome extension",
+        icon: <Chrome size={15} />,
+        run: () => {
+          close();
+          window.open(CHROME_EXTENSIONS[2].storeUrl, "_blank", "noopener");
+        },
+      },
+      {
+        id: "open-smart-download",
+        group: "Actions",
+        label: "Smart Download Organizer",
+        hint: "Chrome Extension",
+        keywords: "smart download organizer folder file rules chrome extension",
+        icon: <Chrome size={15} />,
+        run: () => {
+          close();
+          window.open(CHROME_EXTENSIONS[3].storeUrl, "_blank", "noopener");
         },
       },
     ];

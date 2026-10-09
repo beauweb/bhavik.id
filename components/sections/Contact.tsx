@@ -74,7 +74,7 @@ export default function Contact() {
 
       <div className="cx relative">
         <SectionHeading
-          num="07"
+          num="08"
           path="contact"
           title="Establish connection"
           desc="Currently operating from Ahmedabad. Open to hard problems, serious platforms, and teams that care about speed."
